@@ -1,0 +1,65 @@
+{
+  "High_Poly": {
+    "parts": 84,
+    "bones": 56,
+    "height_m": 1.6470330646261573,
+    "unweighted": 0,
+    "vertices": 34372,
+    "triangles_before_modifiers": 65828,
+    "bound": 84
+  },
+  "Cherifa_Messaadi": {
+    "parts": 84,
+    "bones": 56,
+    "height_m": 1.6470330646261573,
+    "unweighted": 0,
+    "vertices": 34372,
+    "triangles_before_modifiers": 65828,
+    "bound": 84
+  },
+  "FBX": {
+    "parts": 84,
+    "bones": 56,
+    "height_m": 1.6470328168943524,
+    "unweighted": 0,
+    "vertices": 76106,
+    "triangles_before_modifiers": 149788,
+    "bound": 84
+  },
+  "LOD0": {
+    "parts": 1,
+    "bones": 56,
+    "height_m": 1.6470328103750944,
+    "unweighted": 0,
+    "vertices": 66014,
+    "triangles_before_modifiers": 130000,
+    "bound": 1
+  },
+  "LOD1": {
+    "parts": 1,
+    "bones": 56,
+    "height_m": 1.6469957362860441,
+    "unweighted": 0,
+    "vertices": 33384,
+    "triangles_before_modifiers": 64999,
+    "bound": 1
+  },
+  "LOD2": {
+    "parts": 1,
+    "bones": 56,
+    "height_m": 1.6468270551413298,
+    "unweighted": 0,
+    "vertices": 15842,
+    "triangles_before_modifiers": 29999,
+    "bound": 1
+  },
+  "LOD3": {
+    "parts": 1,
+    "bones": 56,
+    "height_m": 1.6470345985144377,
+    "unweighted": 0,
+    "vertices": 7038,
+    "triangles_before_modifiers": 12500,
+    "bound": 1
+  }
+}
