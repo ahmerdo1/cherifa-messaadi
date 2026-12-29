@@ -1,10 +1,12 @@
 # Chérifa Messaadi | April 1949
 
+> **This is version 1, kept for reference.** The current version is [cherifa-messadi](https://github.com/ahmerdo1/cherifa-messadi), with a better-supported face, a full rig and animation.
+
 **Digital historical reconstruction · provisional research study · no authentic historical footage**
 
 ![Blender portrait study](Renders/Portrait/Study.png)
 
-Read the biography](Research/Biography.md), [chronology](Research/Historical_Timeline.md), [sources](Research/Sources.md) and [confidence notes](Research/Reconstruction_Confidence.md) before exhibiting anything.
+Read the [biography](Research/Biography.md), [chronology](Research/Historical_Timeline.md), [sources](Research/Sources.md) and [confidence notes](Research/Reconstruction_Confidence.md) before exhibiting anything.
 
 ## Assets
 
